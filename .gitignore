@@ -1,0 +1,42 @@
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Node tooling (in case you add a build step later)
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Logs
+*.log
+
+# Python cache (if you ever add Python scripts)
+__pycache__/
+*.pyc
+
+# macOS metadata
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
+
+# Files automatically created by macOS when copying dirs
+._*
+
+# clasp backup files (rare but possible)
+*.js.autosave
+
+# Google Apps Script manifest backups
+appsscript.json.autosave
+
+# Shortcuts temp exports
+*.shortcut.download
+
